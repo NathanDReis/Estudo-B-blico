@@ -5,6 +5,7 @@
     "tags": "tags",
     "Anterior": "text",
     "Próximo": "text",
-    "Adicionado": "date"
+    "Adicionado": "date",
+    "Links Completos": "checkbox"
   }
 }

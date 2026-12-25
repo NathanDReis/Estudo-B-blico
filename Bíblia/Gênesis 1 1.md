@@ -1,6 +1,7 @@
 ---
 Próximo: "[[Gênesis 1 2]]"
 Adicionado: 2026-12-16
+Links Completos: true
 ---
 # Versões
 
