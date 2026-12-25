@@ -2,6 +2,7 @@
 Anterior:
 Próximo: "[[João 1 2]]"
 Adicionado: 2026-12-16
+Links Completos: true
 ---
 # Versões
 
@@ -14,3 +15,5 @@ Adicionado: 2026-12-16
 - [[Colossenses 1 18]]
 - [[João 1 14]]
 - [[1 João 1 1]]
+- [[Apocalipse 19 13]]
+- [[João 20 28]]
