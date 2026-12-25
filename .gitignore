@@ -1,0 +1,11 @@
+# Estado local da interface do Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Lixeira do Obsidian
+.trash/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini

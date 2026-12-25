@@ -1,0 +1,7 @@
+{
+  "showRibbon": true,
+  "theme": "moonstone",
+  "accentColor": "#f5a65c",
+  "cssTheme": "Typewriter",
+  "nativeMenus": false
+}

@@ -1,0 +1,9 @@
+---
+Anterior:
+Próximo:
+Adicionado: 2026-12-16
+---
+# Versões
+
+>²⁴ Assim diz o Senhor, teu Redentor, e aquele que te formou desde o útero: Eu sou o Senhor que faz todas as coisas, que estende os céus sozinho, que sozinho posiciona a terra. 
+>**King James 1611 (BKJ)**

@@ -1,0 +1,30 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": false,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "path:Bíblia  ",
+      "color": {
+        "a": 1,
+        "rgb": 16749716
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1.11968503937008,
+  "lineSizeMultiplier": 1.31209735146743,
+  "collapse-forces": true,
+  "centerStrength": 0.600777175580325,
+  "repelStrength": 9.0050107372942,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.7132754626224412,
+  "close": true
+}
